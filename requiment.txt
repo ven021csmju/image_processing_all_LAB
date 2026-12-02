@@ -1,0 +1,7 @@
+Pillow
+matplotlib 
+numpy
+scipy
+mahotas
+opencv-python
+opencv-contrib-python
